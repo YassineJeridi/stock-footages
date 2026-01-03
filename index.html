@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Comprehensive directory of 20 popular stock footage websites for video editors">
+    <title>Stock Footage Directory | Top 20 Video Resources</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <h1 class="logo">
+                    <span class="logo-icon">🎬</span>
+                    Stock Footage Hub
+                </h1>
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                    <span class="theme-icon">🌙</span>
+                </button>
+            </div>
+            <p class="subtitle">Discover the best stock footage websites for your video projects</p>
+        </div>
+    </header>
+
+    <!-- Search and Filter Section -->
+    <section class="controls" role="search">
+        <div class="container">
+            <div class="search-wrapper">
+                <input 
+                    type="search" 
+                    id="searchInput" 
+                    class="search-input" 
+                    placeholder="Search by name or category..."
+                    aria-label="Search stock footage websites"
+                >
+                <span class="search-icon">🔍</span>
+            </div>
+
+            <div class="filter-buttons" role="group" aria-label="Filter options">
+                <button class="filter-btn active" data-filter="all">All Sites</button>
+                <button class="filter-btn" data-filter="free">Free Resources</button>
+                <button class="filter-btn" data-filter="premium">Premium Only</button>
+                <button class="filter-btn" data-filter="both">Free & Premium</button>
+            </div>
+
+            <div class="results-info">
+                <span id="resultsCount">20</span> websites found
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content - Stock Footage Cards -->
+    <main class="main-content">
+        <div class="container">
+            <div class="grid" id="stockGrid">
+
+                <!-- Card 1: Shutterstock -->
+                <article class="card" data-type="premium" data-categories="nature,people,business,technology">
+                    <div class="card-header">
+                        <div class="card-logo">📹</div>
+                        <button class="favorite-btn" aria-label="Add to favorites">
+                            <span class="heart">♡</span>
+                        </button>
+                    </div>
+                    <h2 class="card-title">Shutterstock</h2>
+                    <p class="card-description">
+                        One of the largest stock media providers with millions of high-quality video clips. 
+                        Offers professional-grade footage across all categories with flexible licensing options.
+                    </p>
+                    <div class="card-features">
+                        <span class="badge badge-premium">Premium</span>
+                        <span class="badge badge-license">Standard/Enhanced</span>
+                        <span class="badge badge-quality">4K/HD</span>
+                    </div>
+                    <div class="card-tags">
+                        <span class="tag">Nature</span>
+                        <span class="tag">People</span>
+                        <span class="tag">Business</span>
+                        <span class="tag">Technology</span>
+                    </div>
+                    <a href="https://www.shutterstock.com/video" target="_blank" rel="noopener noreferrer" class="card-link">
+                        Visit Website →
+                    </a>
+                </article>
+
+                <!-- Card 2: Adobe Stock -->
+                <article class="card" data-type="premium" data-categories="nature,people,business,abstract">
+                    <div class="card-header">
+                        <div class="card-logo">🎨</div>
+                        <button class="favorite-btn" aria-label="Add to favorites">
+                            <span class="heart">♡</span>
+                        </button>
+                    </div>
+                    <h2 class="card-title">Adobe Stock</h2>
+                    <p class="card-description">
+                        Seamlessly integrated with Creative Cloud apps, offering premium stock footage. 
+                        Features curated collections and direct integration with Premiere Pro and After Effects.
+                    </p>
+                    <div class="card-features">
+                        <span class="badge badge-premium">Premium</span>
+                        <span class="badge badge-license">Standard/Extended</span>
+                        <span class="badge badge-quality">4K/HD</span>
+                    </div>
+                    <div class="card-tags">
+                        <span class="tag">Nature</span>
+                        <span class="tag">People</span>
+                        <span class="tag">Business</span>
+                        <span class="tag">Abstract</span>
+                    </div>
+                    <a href="https://stock.adobe.com/video" target="_blank" rel="noopener noreferrer" class="card-link">
+                        Visit Website →
+                    </a>
+                </article>
+
+                <!-- Card 3: Pexels -->
+                <article class="card" data-type="free" data-categories="nature,people,urban,lifestyle">
+                    <div class="card-header">
+                        <div class="card-logo">📸</div>
+                        <button class="favorite-btn" aria-label="Add to favorites">
+                            <span class="heart">♡</span>
+                        </button>
+                    </div>
+                    <h2 class="card-title">Pexels</h2>
+                    <p class="card-description">
+                        Completely free stock videos donated by talented creators worldwide. 
+                        No attribution required, perfect for personal and commercial projects with high-quality content.
+                    </p>
+                    <div class="card-features">
+                        <span class="badge badge-free">100% Free</span>
+                        <span class="badge badge-license">CC0 License</span>
+                        <span class="badge badge-quality">4K/HD</span>
+                    </div>
+                    <div class="card-tags">
+                        <span class="tag">Nature</span>
+                        <span class="tag">People</span>
+                        <span class="tag">Urban</span>
+                        <span class="tag">Lifestyle</span>
+                    </div>
+                    <a href="https://www.pexels.com/videos/" target="_blank" rel="noopener noreferrer" class="card-link">
+                        Visit Website →
+                    </a>
+                </article>
+
+                <!-- Card 4: Pixabay -->
+                <article class="card" data-type="free" data-categories="nature,animals,technology,abstract">
+                    <div class="card-header">
+                        <div class="card-logo">🎥</div>
+                        <button class="favorite-btn" aria-label="Add to favorites">
+                            <span class="heart">♡</span>
+                        </button>
+                    </div>
+                    <h2 class="card-title">Pixabay</h2>
+                    <p class="card-description">
+                        Vast collection of free stock footage with no copyright restrictions. 
+                        Community-driven platform with thousands of videos suitable for any project type.
+                    </p>
+                    <div class="card-features">
+                        <span class="badge badge-free">100% Free</span>
+                        <span class="badge badge-license">Pixabay License</span>
+                        <span class="badge badge-quality">4K/HD</span>
+                    </div>
+                    <div class="card-tags">
+                        <span class="tag">Nature</span>
+                        <span class="tag">Animals</span>
+                        <span class="tag">Technology</span>
+                        <span class="tag">Abstract</span>
+                    </div>
+                    <a href="https://pixabay.com/videos/" target="_blank" rel="noopener noreferrer" class="card-link">
+                        Visit Website →
+                    </a>
+                </article>
+
+                <!-- Card 5: Videvo -->
+                <article class="card" data-type="both" data-categories="nature,business,motion-graphics,vfx">
+                    <div class="card-header">
+                        <div class="card-logo">🎞️</div>
+                        <button class="favorite-btn" aria-label="Add to favorites">
+                            <span class="heart">♡</span>
+                        </button>
+                    </div>
+                    <h2 class="card-title">Videvo</h2>
+                    <p class="card-description">
+                        Offers both free and premium stock footage including motion graphics and VFX elements. 
+                        Great resource for video editors looking for creative assets and transitions.
+                    </p>
+                    <div class="card-features">
+                        <span class="badge badge-both">Free & Premium</span>
+                        <span class="badge badge-license">Various Licenses</span>
+                        <span class="badge badge-quality">4K/HD</span>
+                    </div>
+                    <div class="card-tags">
+                        <span class="tag">Nature</span>
+                        <span class="tag">Business</span>
+                        <span class="tag">Motion Graphics</span>
+                        <span class="tag">VFX</span>
+                    </div>
+                    <a href="https://www.videvo.net/" target="_blank" rel="noopener noreferrer" class="card-link">
+                        Visit Website →
+                    </a>
+                </article>
+
+                <!-- Card 6: Coverr -->
+                <article class="card" data-type="free" data-categories="nature,people,urban,abstract">
+                    <div class="card-header">
+                        <div class="card-logo">🌟</div>
+                        <button class="favorite-btn" aria-label="Add to favorites">
+                            <span class="heart">♡</span>
+                        </button>
+                    </div>
+                    <h2 class="card-title">Coverr</h2>
+                    <p class="card-description">
+                        Beautiful, free stock video footage for your homepage background or project. 
+                        Curated collection of aesthetic videos perfect for website headers and hero sections.
+                    </p>
+                    <div class="card-features">
+                        <span class="badge badge-free">100% Free</span>
+                        <span class="badge badge-license">CC0 License</span>
+                        <span class="badge badge-quality">HD</span>
+                    </div>
+                    <div class="card-tags">
+                        <span class="tag">Nature</span>
+                        <span class="tag">People</span>
+                        <span class="tag">Urban</span>
+                        <span class="tag">Abstract</span>
+                    </div>
+                    <a href="https://coverr.co/" target="_blank" rel="noopener noreferrer" class="card-link">
+                        Visit Website →
+                    </a>
+                </article>
+
+                <!-- Card 7: Mixkit -->
+                <article class="card" data-type="free" data-categories="business,people,technology,lifestyle">
+                    <div class="card-header">
+                        <div class="card-logo">🎬</div>
+                        <button class="favorite-btn" aria-label="Add to favorites">
+                            <span class="heart">♡</span>
+                        </button>
+                    </div>
+                    <h2 class="card-title">Mixkit</h2>
+                    <p class="card-description">
+                        Free assets for video projects including stock footage, music, and sound effects. 
+                        All content is completely free with a simple license for commercial and personal use.
+                    </p>
+                    <div class="card-features">
+                        <span class="badge badge-free">100% Free</span>
+                        <span class="badge badge-license">Mixkit License</span>
+                        <span class="badge badge-quality">4K/HD</span>
+                    </div>
+                    <div class="card-tags">
+                        <span class="tag">Business</span>
+                        <span class="tag">People</span>
+                        <span class="tag">Technology</span>
+                        <span class="tag">Lifestyle</span>
+                    </div>
+                    <a href="https://mixkit.co/free-stock-video/" target="_blank" rel="noopener noreferrer" class="card-link">
+                        Visit Website →
+                    </a>
+                </article>
+
+                <!-- Card 8: Videezy -->
+                <article class="card" data-type="both" data-categories="nature,people,business,travel">
+                    <div class="card-header">
+                        <div class="card-logo">📹</div>
+                        <button class="favorite-btn" aria-label="Add to favorites">
+                            <span class="heart">♡</span>
+                        </button>
+                    </div>
+                    <h2 class="card-title">Videezy</h2>
+                    <p class="card-description">
+                        Community-powered platform with thousands of free and premium HD stock videos. 
+                        Features easy download options and diverse categories for every video editing need.
+                    </p>
+                    <div class="card-features">
+                        <span class="badge badge-both">Free & Premium</span>
+                        <span class="badge badge-license">Various Licenses</span>
+                        <span class="badge badge-quality">4K/HD</span>
+                    </div>
+                    <div class="card-tags">
+                        <span class="tag">Nature</span>
+                        <span class="tag">People</span>
+                        <span class="tag">Business</span>
+                        <span class="tag">Travel</span>
+                    </div>
+                    <a href="https://www.videezy.com/" target="_blank" rel="noopener noreferrer" class="card-link">
+                        Visit Website →
+                    </a>
+                </article>
+
+                <!-- Card 9: Motion Array -->
+                <article class="card" data-type="premium" data-categories="motion-graphics,templates,vfx,music">
+                    <div class="card-header">
+                        <div class="card-logo">⚡</div>
+                        <button class="favorite-btn" aria-label="Add to favorites">
+                            <span class="heart">♡</span>
+                        </button>
+                    </div>
+                    <h2 class="card-title">Motion Array</h2>
+                    <p class="card-description">
+                        All-in-one platform for video creators with stock footage, templates, and plugins. 
+                        Subscription-based service offering unlimited downloads of premiere pro templates and assets.
+                    </p>
+                    <div class="card-features">
+                        <span class="badge badge-premium">Premium</span>
+                        <span class="badge badge-license">Subscription</span>
+                        <span class="badge badge-quality">4K/HD</span>
+                    </div>
+                    <div class="card-tags">
+                        <span class="tag">Motion Graphics</span>
+                        <span class="tag">Templates</span>
+                        <span class="tag">VFX</span>
+                        <span class="tag">Music</span>
+                    </div>
+                    <a href="https://motionarray.com/" target="_blank" rel="noopener noreferrer" class="card-link">
+                        Visit Website →
+                    </a>
+                </article>
+
+                <!-- Card 10: Storyblocks -->
+                <article class="card" data-type="premium" data-categories="nature,people,business,lifestyle">
+                    <div class="card-header">
+                        <div class="card-logo">🎯</div>
+                        <button class="favorite-btn" aria-label="Add to favorites">
+                            <span class="heart">♡</span>
+                        </button>
+                    </div>
+                    <h2 class="card-title">Storyblocks</h2>
+                    <p class="card-description">
+                        Unlimited downloads with a subscription model covering stock video, audio, and images. 
+                        Extensive library with royalty-free content ideal for frequent video production.
+                    </p>
+                    <div class="card-features">
+                        <span class="badge badge-premium">Premium</span>
+                        <span class="badge badge-license">Unlimited</span>
+                        <span class="badge badge-quality">4K/HD</span>
+                    </div>
+                    <div class="card-tags">
+                        <span class="tag">Nature</span>
+                        <span class="tag">People</span>
+                        <span class="tag">Business</span>
+                        <span class="tag">Lifestyle</span>
+                    </div>
+                    <a href="https://www.storyblocks.com/video" target="_blank" rel="noopener noreferrer" class="card-link">
+                        Visit Website →
+                    </a>
+                </article>
+
+                <!-- Card 11: Pond5 -->
+                <article class="card" data-type="premium" data-categories="nature,wildlife,cinematic,aerial">
+                    <div class="card-header">
+                        <div class="card-logo">🌊</div>
+                        <button class="favorite-btn" aria-label="Add to favorites">
+                            <span class="heart">♡</span>
+                        </button>
+                    </div>
+                    <h2 class="card-title">Pond5</h2>
+                    <p class="card-description">
+                        World's largest stock media marketplace with contributor-driven content. 
+                        Pay-per-clip model offering unique and rare footage including aerial and cinematic shots.
+                    </p>
+                    <div class="card-features">
+                        <span class="badge badge-premium">Premium</span>
+                        <span class="badge badge-license">Royalty-Free</span>
+                        <span class="badge badge-quality">8K/4K/HD</span>
+                    </div>
+                    <div class="card-tags">
+                        <span class="tag">Nature</span>
+                        <span class="tag">Wildlife</span>
+                        <span class="tag">Cinematic</span>
+                        <span class="tag">Aerial</span>
+                    </div>
+                    <a href="https://www.pond5.com/stock-video-footage/" target="_blank" rel="noopener noreferrer" class="card-link">
+                        Visit Website →
+                    </a>
+                </article>
+
+                <!-- Card 12: Getty Images -->
+                <article class="card" data-type="premium" data-categories="news,sports,editorial,celebrities">
+                    <div class="card-header">
+                        <div class="card-logo">👑</div>
+                        <button class="favorite-btn" aria-label="Add to favorites">
+                            <span class="heart">♡</span>
+                        </button>
+                    </div>
+                    <h2 class="card-title">Getty Images</h2>
+                    <p class="card-description">
+                        Premium stock footage provider with exclusive editorial and creative content. 
+                        Industry leader offering high-end professional footage for broadcast and commercial use.
+                    </p>
+                    <div class="card-features">
+                        <span class="badge badge-premium">Premium</span>
+                        <span class="badge badge-license">Rights-Managed</span>
+                        <span class="badge badge-quality">4K/HD</span>
+                    </div>
+                    <div class="card-tags">
+                        <span class="tag">News</span>
+                        <span class="tag">Sports</span>
+                        <span class="tag">Editorial</span>
+                        <span class="tag">Celebrities</span>
+                    </div>
+                    <a href="https://www.gettyimages.com/videos" target="_blank" rel="noopener noreferrer" class="card-link">
+                        Visit Website →
+                    </a>
+                </article>
+
+                <!-- Card 13: iStock -->
+                <article class="card" data-type="premium" data-categories="business,people,lifestyle,technology">
+                    <div class="card-header">
+                        <div class="card-logo">💼</div>
+                        <button class="favorite-btn" aria-label="Add to favorites">
+                            <span class="heart">♡</span>
+                        </button>
+                    </div>
+                    <h2 class="card-title">iStock</h2>
+                    <p class="card-description">
+                        Getty Images' affordable stock content platform with credit-based pricing. 
+                        Excellent balance of quality and affordability with flexible subscription plans.
+                    </p>
+                    <div class="card-features">
+                        <span class="badge badge-premium">Premium</span>
+                        <span class="badge badge-license">Royalty-Free</span>
+                        <span class="badge badge-quality">4K/HD</span>
+                    </div>
+                    <div class="card-tags">
+                        <span class="tag">Business</span>
+                        <span class="tag">People</span>
+                        <span class="tag">Lifestyle</span>
+                        <span class="tag">Technology</span>
+                    </div>
+                    <a href="https://www.istockphoto.com/video" target="_blank" rel="noopener noreferrer" class="card-link">
+                        Visit Website →
+                    </a>
+                </article>
+
+                <!-- Card 14: Envato Elements -->
+                <article class="card" data-type="premium" data-categories="templates,motion-graphics,music,business">
+                    <div class="card-header">
+                        <div class="card-logo">🎪</div>
+                        <button class="favorite-btn" aria-label="Add to favorites">
+                            <span class="heart">♡</span>
+                        </button>
+                    </div>
+                    <h2 class="card-title">Envato Elements</h2>
+                    <p class="card-description">
+                        Unlimited downloads of stock footage, templates, and creative assets with subscription. 
+                        Massive library covering everything from video templates to stock footage and music.
+                    </p>
+                    <div class="card-features">
+                        <span class="badge badge-premium">Premium</span>
+                        <span class="badge badge-license">Subscription</span>
+                        <span class="badge badge-quality">4K/HD</span>
+                    </div>
+                    <div class="card-tags">
+                        <span class="tag">Templates</span>
+                        <span class="tag">Motion Graphics</span>
+                        <span class="tag">Music</span>
+                        <span class="tag">Business</span>
+                    </div>
+                    <a href="https://elements.envato.com/video" target="_blank" rel="noopener noreferrer" class="card-link">
+                        Visit Website →
+                    </a>
+                </article>
+
+                <!-- Card 15: Artgrid -->
+                <article class="card" data-type="premium" data-categories="cinematic,artistic,nature,travel">
+                    <div class="card-header">
+                        <div class="card-logo">🎭</div>
+                        <button class="favorite-btn" aria-label="Add to favorites">
+                            <span class="heart">♡</span>
+                        </button>
+                    </div>
+                    <h2 class="card-title">Artgrid</h2>
+                    <p class="card-description">
+                        Premium cinematic stock footage focused on artistic and high-quality content. 
+                        Filmmaker-focused platform with carefully curated clips for professional productions.
+                    </p>
+                    <div class="card-features">
+                        <span class="badge badge-premium">Premium</span>
+                        <span class="badge badge-license">Subscription</span>
+                        <span class="badge badge-quality">6K/4K/HD</span>
+                    </div>
+                    <div class="card-tags">
+                        <span class="tag">Cinematic</span>
+                        <span class="tag">Artistic</span>
+                        <span class="tag">Nature</span>
+                        <span class="tag">Travel</span>
+                    </div>
+                    <a href="https://artgrid.io/" target="_blank" rel="noopener noreferrer" class="card-link">
+                        Visit Website →
+                    </a>
+                </article>
+
+                <!-- Card 16: FilmSupply -->
+                <article class="card" data-type="premium" data-categories="cinematic,artistic,documentary,lifestyle">
+                    <div class="card-header">
+                        <div class="card-logo">🎦</div>
+                        <button class="favorite-btn" aria-label="Add to favorites">
+                            <span class="heart">♡</span>
+                        </button>
+                    </div>
+                    <h2 class="card-title">FilmSupply</h2>
+                    <p class="card-description">
+                        Boutique stock footage library with handpicked cinematic clips from filmmakers. 
+                        Premium pricing for exclusive, high-end footage with a focus on storytelling quality.
+                    </p>
+                    <div class="card-features">
+                        <span class="badge badge-premium">Premium</span>
+                        <span class="badge badge-license">Royalty-Free</span>
+                        <span class="badge badge-quality">6K/4K</span>
+                    </div>
+                    <div class="card-tags">
+                        <span class="tag">Cinematic</span>
+                        <span class="tag">Artistic</span>
+                        <span class="tag">Documentary</span>
+                        <span class="tag">Lifestyle</span>
+                    </div>
+                    <a href="https://www.filmsupply.com/" target="_blank" rel="noopener noreferrer" class="card-link">
+                        Visit Website →
+                    </a>
+                </article>
+
+                <!-- Card 17: Dissolve -->
+                <article class="card" data-type="premium" data-categories="business,lifestyle,technology,people">
+                    <div class="card-header">
+                        <div class="card-logo">💎</div>
+                        <button class="favorite-btn" aria-label="Add to favorites">
+                            <span class="heart">♡</span>
+                        </button>
+                    </div>
+                    <h2 class="card-title">Dissolve</h2>
+                    <p class="card-description">
+                        Curated collection of premium stock footage representing diverse contributors. 
+                        Focus on unique, creative content that stands out from typical stock footage aesthetics.
+                    </p>
+                    <div class="card-features">
+                        <span class="badge badge-premium">Premium</span>
+                        <span class="badge badge-license">Royalty-Free</span>
+                        <span class="badge badge-quality">4K/HD</span>
+                    </div>
+                    <div class="card-tags">
+                        <span class="tag">Business</span>
+                        <span class="tag">Lifestyle</span>
+                        <span class="tag">Technology</span>
+                        <span class="tag">People</span>
+                    </div>
+                    <a href="https://dissolve.com/videos" target="_blank" rel="noopener noreferrer" class="card-link">
+                        Visit Website →
+                    </a>
+                </article>
+
+                <!-- Card 18: Mazwai -->
+                <article class="card" data-type="free" data-categories="cinematic,nature,urban,travel">
+                    <div class="card-header">
+                        <div class="card-logo">🌄</div>
+                        <button class="favorite-btn" aria-label="Add to favorites">
+                            <span class="heart">♡</span>
+                        </button>
+                    </div>
+                    <h2 class="card-title">Mazwai</h2>
+                    <p class="card-description">
+                        Free cinematic stock video clips from talented videographers worldwide. 
+                        Curated collection focusing on quality over quantity with beautiful, artistic footage.
+                    </p>
+                    <div class="card-features">
+                        <span class="badge badge-free">100% Free</span>
+                        <span class="badge badge-license">CC BY 3.0</span>
+                        <span class="badge badge-quality">HD</span>
+                    </div>
+                    <div class="card-tags">
+                        <span class="tag">Cinematic</span>
+                        <span class="tag">Nature</span>
+                        <span class="tag">Urban</span>
+                        <span class="tag">Travel</span>
+                    </div>
+                    <a href="https://mazwai.com/" target="_blank" rel="noopener noreferrer" class="card-link">
+                        Visit Website →
+                    </a>
+                </article>
+
+                <!-- Card 19: Life of Vids -->
+                <article class="card" data-type="free" data-categories="lifestyle,people,urban,nature">
+                    <div class="card-header">
+                        <div class="card-logo">🌱</div>
+                        <button class="favorite-btn" aria-label="Add to favorites">
+                            <span class="heart">♡</span>
+                        </button>
+                    </div>
+                    <h2 class="card-title">Life of Vids</h2>
+                    <p class="card-description">
+                        Free stock videos for commercial and personal projects with no attribution needed. 
+                        Regularly updated with fresh content covering lifestyle and everyday moments.
+                    </p>
+                    <div class="card-features">
+                        <span class="badge badge-free">100% Free</span>
+                        <span class="badge badge-license">CC0 License</span>
+                        <span class="badge badge-quality">HD</span>
+                    </div>
+                    <div class="card-tags">
+                        <span class="tag">Lifestyle</span>
+                        <span class="tag">People</span>
+                        <span class="tag">Urban</span>
+                        <span class="tag">Nature</span>
+                    </div>
+                    <a href="https://www.lifeofvids.com/" target="_blank" rel="noopener noreferrer" class="card-link">
+                        Visit Website →
+                    </a>
+                </article>
+
+                <!-- Card 20: Clipstill -->
+                <article class="card" data-type="free" data-categories="nature,travel,urban,abstract">
+                    <div class="card-header">
+                        <div class="card-logo">🎬</div>
+                        <button class="favorite-btn" aria-label="Add to favorites">
+                            <span class="heart">♡</span>
+                        </button>
+                    </div>
+                    <h2 class="card-title">Clipstill</h2>
+                    <p class="card-description">
+                        Free high-quality stock videos for personal and commercial use without restrictions. 
+                        Growing library with aesthetic content perfect for creative video projects and backgrounds.
+                    </p>
+                    <div class="card-features">
+                        <span class="badge badge-free">100% Free</span>
+                        <span class="badge badge-license">CC0 License</span>
+                        <span class="badge badge-quality">HD</span>
+                    </div>
+                    <div class="card-tags">
+                        <span class="tag">Nature</span>
+                        <span class="tag">Travel</span>
+                        <span class="tag">Urban</span>
+                        <span class="tag">Abstract</span>
+                    </div>
+                    <a href="https://www.clipstill.com/" target="_blank" rel="noopener noreferrer" class="card-link">
+                        Visit Website →
+                    </a>
+                </article>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Stock Footage Hub. All rights reserved.</p>
+            <p class="footer-note">Curated resource directory for video editors and content creators</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
